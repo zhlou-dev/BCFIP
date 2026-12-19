@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-19T15:08:20.616867+08:00",
-  "generated_compact": "12-19 15:08",
+  "generated_at": "2026-12-19T21:02:23.951604+08:00",
+  "generated_compact": "12-19 21:02",
   "fresh_hours": 24,
-  "total_entries": 483,
+  "total_entries": 482,
   "active_sources": 15,
   "total_sources": 19,
   "format": "IP:PORT#QNAir丨归属地(未知则运营商)丨上游标识丨序号(001起)",
@@ -14,7 +14,7 @@
       "path": "cmliu/all.txt",
       "entries": 20,
       "active": true,
-      "last_updated": "2026-12-19T15:08:01.031170+08:00"
+      "last_updated": "2026-12-19T21:02:03.822987+08:00"
     },
     {
       "name": "cmliu2",
@@ -23,7 +23,7 @@
       "path": "cmliu2/all.txt",
       "entries": 19,
       "active": true,
-      "last_updated": "2026-12-19T15:08:01.146008+08:00"
+      "last_updated": "2026-12-19T21:02:03.970410+08:00"
     },
     {
       "name": "luoli",
@@ -32,7 +32,7 @@
       "path": "luoli/all.txt",
       "entries": 32,
       "active": true,
-      "last_updated": "2026-12-19T15:08:03.814335+08:00"
+      "last_updated": "2026-12-19T21:02:06.542369+08:00"
     },
     {
       "name": "lzj",
@@ -41,16 +41,16 @@
       "path": "lzj/all.txt",
       "entries": 50,
       "active": true,
-      "last_updated": "2026-12-19T15:08:04.195048+08:00"
+      "last_updated": "2026-12-19T21:02:06.969041+08:00"
     },
     {
       "name": "mia",
       "label": "Mia",
       "code": "MIA",
       "path": "mia/all.txt",
-      "entries": 16,
+      "entries": 15,
       "active": true,
-      "last_updated": "2026-12-19T15:08:04.288406+08:00"
+      "last_updated": "2026-12-19T21:02:07.100618+08:00"
     },
     {
       "name": "cfyes",
@@ -59,7 +59,7 @@
       "path": "cfyes/all.txt",
       "entries": 30,
       "active": true,
-      "last_updated": "2026-12-19T15:08:07.373319+08:00"
+      "last_updated": "2026-12-19T21:02:10.102949+08:00"
     },
     {
       "name": "vvhan",
@@ -77,7 +77,7 @@
       "path": "wetest/all.txt",
       "entries": 15,
       "active": true,
-      "last_updated": "2026-12-19T15:08:08.405035+08:00"
+      "last_updated": "2026-12-19T21:02:11.095666+08:00"
     },
     {
       "name": "uouin",
@@ -86,7 +86,7 @@
       "path": "uouin/all.txt",
       "entries": 40,
       "active": true,
-      "last_updated": "2026-12-19T15:08:13.543072+08:00"
+      "last_updated": "2026-12-19T21:02:13.247253+08:00"
     },
     {
       "name": "nirevil",
@@ -95,7 +95,7 @@
       "path": "nirevil/all.txt",
       "entries": 40,
       "active": true,
-      "last_updated": "2026-12-19T15:08:13.654733+08:00"
+      "last_updated": "2026-12-19T21:02:13.464875+08:00"
     },
     {
       "name": "gslege",
@@ -104,7 +104,7 @@
       "path": "gslege/all.txt",
       "entries": 98,
       "active": true,
-      "last_updated": "2026-12-19T15:08:14.006284+08:00"
+      "last_updated": "2026-12-19T21:02:14.070738+08:00"
     },
     {
       "name": "zhixuanwang",
@@ -113,7 +113,7 @@
       "path": "zhixuanwang/all.txt",
       "entries": 1,
       "active": true,
-      "last_updated": "2026-12-19T15:08:14.075376+08:00"
+      "last_updated": "2026-12-19T21:02:14.288289+08:00"
     },
     {
       "name": "s5gy",
@@ -131,7 +131,7 @@
       "path": "moistr/all.txt",
       "entries": 32,
       "active": true,
-      "last_updated": "2026-12-19T15:08:15.187809+08:00"
+      "last_updated": "2026-12-19T21:02:16.565550+08:00"
     },
     {
       "name": "chili",
@@ -140,7 +140,7 @@
       "path": "chili/all.txt",
       "entries": 27,
       "active": true,
-      "last_updated": "2026-12-19T15:08:15.442726+08:00"
+      "last_updated": "2026-12-19T21:02:16.968765+08:00"
     },
     {
       "name": "kristi",
@@ -149,7 +149,7 @@
       "path": "kristi/all.txt",
       "entries": 35,
       "active": true,
-      "last_updated": "2026-12-19T15:08:16.630898+08:00"
+      "last_updated": "2026-12-19T21:02:18.787042+08:00"
     },
     {
       "name": "zrf",
@@ -167,7 +167,7 @@
       "path": "danfeng/all.txt",
       "entries": 28,
       "active": true,
-      "last_updated": "2026-12-19T15:08:18.863996+08:00"
+      "last_updated": "2026-12-19T21:02:21.794627+08:00"
     },
     {
       "name": "tiancheng",
